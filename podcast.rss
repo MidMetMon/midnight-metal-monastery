@@ -5,7 +5,7 @@
     <link>https://midnightmetalmonastery.com/</link>
     <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:38:39 +0000</lastBuildDate>
     <ttl>3600</ttl>
     <itunes:author>David Larry Carroll, Abbot and Andrew C. Schlett, First Prior</itunes:author>
     <itunes:subtitle>Christian Rock and Metal Podcast</itunes:subtitle>
@@ -447,6 +447,20 @@
       <enclosure url="https://archive.org/download/mmm-242/MMM%20242.mp3" type="audio/mpeg" length="139416992"/>
     </item>
     <item>
+      <title>Midnight Metal Monastery #241</title>
+      <link>https://archive.org/details/mmm-241</link>
+      <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
+      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://archive.org/download/mmm-241/MMM%20241.mp3</guid>
+      <itunes:author>David Larry Carroll, Abbot and Andrew C. Schlett, First Prior</itunes:author>
+      <itunes:episode>241</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>The bells ring, the amps roar, and the Warrior Monks gather again for episode 241. Enter the Midnight Metal Monastery and hear the thunder that shakes the gates of Hell!</itunes:summary>
+      <itunes:duration>58:00</itunes:duration>
+      <itunes:image href="https://archive.org/services/img/mmm-241"/>
+      <enclosure url="https://archive.org/download/mmm-241/MMM%20241.mp3" type="audio/mpeg" length="139298583"/>
+    </item>
+    <item>
       <title>Midnight Metal Monastery #239</title>
       <link>https://archive.org/details/mmm-239</link>
       <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
@@ -739,6 +753,20 @@
       <itunes:duration>58:00</itunes:duration>
       <itunes:image href="https://archive.org/services/img/mmm-219"/>
       <enclosure url="https://archive.org/download/mmm-219/MMM%20219.mp3" type="audio/mpeg" length="139321107"/>
+    </item>
+    <item>
+      <title>Midnight Metal Monastey #218</title>
+      <link>https://archive.org/details/mmm-218</link>
+      <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
+      <pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://archive.org/download/mmm-218/MMM%20218.mp3</guid>
+      <itunes:author>David Larry Carroll, Abbot and Andrew C. Schlett, First Prior</itunes:author>
+      <itunes:episode>218</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>The bells ring, the amps roar, and the Warrior Monks gather again for episode 218. Enter the Midnight Metal Monastery and hear the thunder that shakes the gates of Hell!</itunes:summary>
+      <itunes:duration>58:00</itunes:duration>
+      <itunes:image href="https://archive.org/services/img/mmm-218"/>
+      <enclosure url="https://archive.org/download/mmm-218/MMM%20218.mp3" type="audio/mpeg" length="139430750"/>
     </item>
     <item>
       <title>Midnight Metal Monastery #217</title>
@@ -1567,6 +1595,20 @@
       <enclosure url="https://archive.org/download/mmm-161/MMM%20161.mp3" type="audio/mpeg" length="139271450"/>
     </item>
     <item>
+      <title>Midnight Metal Monastery #160</title>
+      <link>https://archive.org/details/mmm-160</link>
+      <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
+      <pubDate>Wed, 13 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://archive.org/download/mmm-160/MMM%20160.mp3</guid>
+      <itunes:author>David Larry Carroll, Abbot and Andrew C. Schlett, First Prior</itunes:author>
+      <itunes:episode>160</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>The bells ring, the amps roar, and the Warrior Monks gather again for episode 160. Enter the Midnight Metal Monastery and hear the thunder that shakes the gates of Hell!</itunes:summary>
+      <itunes:duration>58:00</itunes:duration>
+      <itunes:image href="https://archive.org/services/img/mmm-160"/>
+      <enclosure url="https://archive.org/download/mmm-160/MMM%20160.mp3" type="audio/mpeg" length="139299459"/>
+    </item>
+    <item>
       <title>Midnight Metal Monastery #159</title>
       <link>https://archive.org/details/mmm-159</link>
       <description>We are the Warrior Monks of Christian Rock—slamming the jams that worship the Lamb, servants of the Almighty God. A Christian Rock and Metal Podcast.</description>
@@ -1619,7 +1661,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:summary>The bells ring, the amps roar, and the Warrior Monks gather again for episode 156. Enter the Midnight Metal Monastery and hear the thunder that shakes the gates of Hell!</itunes:summary>
       <itunes:duration>58:00</itunes:duration>
-      <itunes:image href="https://midmetmon.github.io/midnight-metal-monastery/images/midnight-metal-monastery_itemimage_upscayl_4x.jpg"/>
+      <itunes:image href="https://archive.org/services/img/mmm-156"/>
       <enclosure url="https://archive.org/download/mmm-156/MMM%20156.mp3" type="audio/mpeg" length="139323678"/>
     </item>
     <item>
